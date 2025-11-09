@@ -1,0 +1,160 @@
+/* GLOBAL */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #fffaf5;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #201f1f;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+}
+
+.logo {
+  height: 55px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  background: #e6e6e6;
+  padding: 130px 20px 80px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.filter-container {
+  margin-top: 15px;
+}
+.filter-btn {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #f8caca;
+  cursor: pointer;
+  margin: 5px;
+  font-weight: bold;
+}
+.filter-btn.active {
+  background: #0066ff;
+  color: white;
+}
+
+/* PRODUK */
+.product-section {
+  margin: 60px auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: left;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 340px;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+  font-size: 18px;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.product-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.price {
+  font-weight: bold;
+  color: #0073e6;
+  font-size: 20px;
+}
+
+/* TOMBOL TAMBAH */
+.add-cart {
+  padding: 10px 18px;
+  background: #00b914;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  margin-top: 10px;
+  transition: 0.3s;
+  
+}
+.add-cart:hover {
+  background: #009c12;
+}
+
+/* KERANJANG */
+.cart-section {
+  padding: 40px;
+  background: #f5f5f5;
+  border-top: 2px solid #ddd;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.cart-table tr {
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-table td {
+  padding: 12px 10px;
+  font-size: 16px;
+}
+
+.cart-table td.price {
+  color: #0073e6;
+  font-weight: bold;
+  text-align: right;
+}
+
+button.remove-btn {
+  background: #ff3b3b;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+button.remove-btn:hover {
+  background: #d60000;
+}
+
+#cart-total {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
